@@ -147,6 +147,12 @@ section{padding-block:88px}
 .fact span{font-size:14.5px;color:var(--muted)}
 .src{font-size:13px;color:var(--muted);margin-top:16px}
 
+.timeline{list-style:none;margin:8px 0 0;padding:0 0 0 18px;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:18px}
+.timeline li{position:relative;display:flex;flex-direction:column;gap:2px}
+.timeline li::before{content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.timeline li.now::before{background:var(--accent);border-color:var(--accent)}
+.timeline b{font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:var(--accent)}
+.timeline span{font-size:15.5px;color:var(--muted)}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
 .mailbox{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .mail{font-family:var(--mono);font-size:clamp(15px,2.2vw,20px);font-weight:700;padding:12px 16px;border:1px solid var(--band-line);border-radius:8px;user-select:all;overflow-wrap:anywhere}
@@ -342,11 +348,18 @@ footer .brand span{font-size:20px}
     <div class="wrap cols">
       <div class="stack">
         <span class="eyebrow">Quem somos</span>
-        <h2>Da prevenção a fraude em pagamentos para a segurança dos agentes de IA.</h2>
+        <h2>Nove anos protegendo pagamentos. Agora, os agentes de IA que pagam.</h2>
+        <ol class="timeline" aria-label="Linha do tempo da Hekora">
+          <li><b>2017</b><span>Pagamentos e antifraude</span></li>
+          <li><b>2025</b><span>Nasce a ideia</span></li>
+          <li><b>2026</b><span>Primeiros resultados em Lightning e Solana</span></li>
+          <li class="now"><b>Dez 2026</b><span>Nasce a Hekora</span></li>
+        </ol>
       </div>
       <div class="stack">
-        <p>Desde 2017, o fundador trabalha com empresas de pagamento e fintechs: monitoramento de transações, chargeback e modelos antifraude.</p>
-        <p>Quando os agentes de IA ganharam carteira, surgiu uma pergunta nova: quem garante que eles não vão pagar quem não deve? A Hekora nasceu em outubro de 2026 como um laboratório aberto para medir esse risco, e hoje testa, trava e audita agentes que movimentam dinheiro.</p>
+        <p>Desde 2017, Christopher Silva trabalha na linha de frente de pagamentos e antifraude: monitoramento de transações, chargeback, cartões e Open Finance, em empresas como Nuvemshop, RecargaPay, Payface, Pagare e Amex.</p>
+        <p>Em 2025, a inteligência artificial começou a pagar sozinha, e também a ser enganada. Foi aí que nasceu a ideia: testar agentes de IA como se testa um sistema antifraude, com golpes reais, e travar o pagamento errado antes que ele aconteça.</p>
+        <p>A ideia virou laboratório, com resultados medidos em redes de teste Lightning e Solana. Em dezembro de 2026, ganhou nome próprio: Hekora.</p>
         <p class="muted">Fundada por Christopher Silva, em São Paulo.</p>
       </div>
     </div>

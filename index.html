@@ -166,7 +166,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 footer .brand span{font-size:20px}
 footer .foot-right{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 footer .inception{display:inline-flex;line-height:0}
-footer .inception img{height:30px;width:auto;display:block}
+footer .inception img{height:clamp(44px,4vw,52px);width:auto;display:block;transition:transform .3s var(--ease,ease)}
+footer .inception:hover img{transform:translateY(-2px)}
 
 @media (max-width:980px){
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -494,7 +495,7 @@ header.top.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.06)}
       <span>ekora</span>
     </a>
     <span class="foot-right">
-      <a class="inception" href="https://www.nvidia.com/en-us/startups/" target="_blank" rel="noopener" aria-label="Membro do NVIDIA Inception Program"><img src="nvidia-inception-program-badge.svg" alt="NVIDIA Inception Program" width="69" height="30" loading="lazy"></a>
+      <a class="inception" href="https://www.nvidia.com/en-us/startups/" target="_blank" rel="noopener" aria-label="Membro do NVIDIA Inception Program"><img src="nvidia-inception-program-badge.svg" alt="NVIDIA Inception Program" width="141" height="52" loading="lazy"></a>
       <span>© 2026 Hekora · São Paulo, Brasil</span>
     </span>
   </div>
